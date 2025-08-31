@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# env
+.env
+.env.local
+
+# misc
+*.mp4
+*.avi
+*.mov
+*.log

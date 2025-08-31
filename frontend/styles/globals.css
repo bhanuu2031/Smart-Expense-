@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 Global Theme Setup */
+:root {
+  --color-primary: #2563eb; /* blue-600 */
+  --color-secondary: #7c3aed; /* purple-600 */
+  --color-accent: #10b981; /* emerald-500 */
+  --color-bg: #f9fafb; /* gray-50 */
+}
+
+/* 🌟 Base styles */
+html, body {
+  @apply min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 
+         text-gray-900 dark:from-gray-900 dark:via-gray-800 dark:to-black dark:text-gray-100;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🌟 Smooth animations for everything */
+* {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+/* 🌟 Buttons */
+button {
+  @apply px-4 py-2 rounded-lg font-medium shadow-md focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+/* Primary CTA buttons */
+button[type="submit"], .btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white 
+         hover:from-blue-700 hover:to-purple-700 hover:scale-105;
+}
+
+/* Secondary buttons */
+button.btn-secondary {
+  @apply bg-gray-200 text-gray-700 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600;
+}
+
+/* 🌟 Inputs */
+input, select, textarea {
+  @apply w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 
+         bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm
+         focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
+
+/* 🌟 Cards - Glassmorphism */
+.card {
+  @apply bg-white/70 dark:bg-gray-800/70 backdrop-blur-lg 
+         rounded-2xl shadow-lg border border-gray-200/50 dark:border-gray-700/50 p-6;
+  transition: transform 0.2s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-4px) scale(1.01);
+}
+
+/* 🌟 Headings */
+h1, h2, h3, h4 {
+  @apply font-bold text-gray-900 dark:text-gray-100;
+}
+
+h1 {
+  @apply text-4xl md:text-5xl;
+}
+h2 {
+  @apply text-3xl md:text-4xl;
+}
+h3 {
+  @apply text-xl md:text-2xl;
+}
+
+/* 🌟 Links */
+a {
+  @apply font-medium text-blue-600 hover:text-purple-600 no-underline transition;
+}
+
+/* 🌟 Animations */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
